@@ -1,0 +1,18 @@
+# Python environment and caches
+yolo-env/
+__pycache__/
+*.egg-info/
+
+# Big local data - not for GitHub
+data/
+runs/
+*.mp4
+
+# Downloaded base models (re-downloaded automatically)
+yolo11n*.pt
+yoloe*.pt
+FastSAM*.pt
+mobileclip*.ts
+
+# Keep the trained model the module uses
+!perception/weights/best.pt
