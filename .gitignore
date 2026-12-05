@@ -16,3 +16,6 @@ mobileclip*.ts
 
 # Keep the trained model the module uses
 !perception/weights/best.pt
+
+outputs/
+yolo11s-seg.pt
